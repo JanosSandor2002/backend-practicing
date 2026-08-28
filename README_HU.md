@@ -1,4 +1,4 @@
-🇬🇧 English | [🇭🇺 Magyar](README.md)
+[🇬🇧 English](README.md) | 🇭🇺 Magyar
 
 # backend-practicing
 

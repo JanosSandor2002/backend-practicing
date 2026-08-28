@@ -1,3 +1,5 @@
+🇬🇧 English | [🇭🇺 Magyar](README.md)
+
 # backend-practicing
 
 Ez a repó a backend fejlesztés gyakorlására szolgáló terep — itt kísérletezem különböző technológiákkal és keretrendszerekkel, hogy elmélyítsem a tudásomat, és egymás mellett tudjam összehasonlítani a megközelítéseket.

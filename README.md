@@ -1,41 +1,44 @@
 # backend-practicing
 
-Ez a repó a backend fejlesztés gyakorlására szolgál — különböző technológiákkal és keretrendszerekkel kísérletezem benne, hogy elmélyítsem a tudásomat és összehasonlítsam a megközelítéseket.
+This repository is my backend development practice space — a place to experiment with different technologies and frameworks in order to deepen my understanding and compare approaches side by side.
 
-## Branch struktúra
+## Repository Purpose
 
-A repóban jelenleg **három branch** fut párhuzamosan, mindegyik egy másik technológiai stack-et gyakorol:
+Unlike a production project, this repo is intentionally a **sandbox**. Each branch represents a separate learning track, focused on mastering a specific technology stack or framework in isolation. The goal is to build enough confidence and hands-on experience with each one that I can make informed decisions when applying them to real projects — for example, the NestJS and Spring Boot experience gained here feeds directly into my own SaaS projects.
+
+## Branch Structure
+
+There are currently **three active branches**, each dedicated to a different stack:
 
 ### `nodejs`
-
-Nyers Node.js gyakorlás, framework nélkül (vagy minimális eszközökkel) — a cél, hogy a mögöttes alapokat (HTTP, routing, middleware logika) framework absztrakciók nélkül is átlássam.
+Raw Node.js practice, without a framework (or with minimal tooling). The goal here is to understand the underlying fundamentals — HTTP handling, routing, middleware logic, request/response lifecycle — without the abstractions that frameworks like NestJS or Express normally provide. This branch is meant to build a solid low-level foundation before relying on higher-level tools.
 
 ### `nestjs`
-
-NestJS-es gyakorlás — modulok, controllerek, service-ek, dependency injection (IoC konténer), DTO-k és validáció. Itt épül egy CRUD API (jelenleg Tasks CRUD), amit a Spring Boot-os hátteremhez hasonlítva tanulok — sok fogalom (IoC, moduláris felépítés, decorator-ök) ismerős párhuzamokat mutat a Spring-es világból.
+NestJS practice — covering modules, controllers, services, dependency injection (the IoC container), DTOs, and validation. A CRUD API is being built here (currently a Tasks CRUD), and I'm learning it in direct comparison with my Spring Boot background — many concepts (IoC, modular architecture, decorators) map surprisingly well onto what I already know from the Spring ecosystem.
 
 ### `spring-boot`
+Spring Boot practice, following along with an **Udemy course**. The lessons and exercises from the course structure what gets built on this branch, focusing on layered architecture (controller–service–repository), JPA/Hibernate, and related best practices.
 
-Spring Boot-os gyakorlás **Udemy kurzus alapján** halad — a kurzus leckéit követve épülnek fel a projektek/feature-ök ezen a brenchen, réteges architektúra (controller–service–repository), JPA/Hibernate és a hozzá tartozó best practice-ek gyakorlásával.
-
-## Váltás a branchek között
+## Switching Between Branches
 
 ```bash
-# Aktuális branchek listázása
+# List all branches
 git branch -a
 
-# Váltás egy adott branchre
+# Switch to a specific branch
 git checkout nodejs
 git checkout nestjs
 git checkout spring-boot
 
-# Friss branch lehúzása, ha még nincs helyben
+# Pull down a branch that doesn't exist locally yet
 git fetch origin
 git checkout -b spring-boot origin/spring-boot
 ```
 
-Mivel a branchek egymástól független gyakorlási irányokat képviselnek (nem lesznek egymásba mergelve), érdemes mindig `git status`-szal ellenőrizni, hogy tiszta working directory-ból váltasz-e branch-et.
+Since these branches represent independent practice tracks (and are not meant to be merged into one another), it's a good idea to run `git status` before switching, to make sure you're starting from a clean working directory.
 
-## Cél
+## Notes
 
-A repó nem egy éles projekt, hanem egy **gyakorlóterep**: minden branch egy-egy technológiai réteg vagy framework mélyebb megértését szolgálja, hogy magabiztosabban tudjak választani és dolgozni ezek között valós projekteken (pl. a NestJS-es és Spring Boot-os tapasztalat közvetlenül hasznosul a saját SaaS projektjeimben is).
+- Each branch is self-contained — code, dependencies, and structure differ intentionally between them.
+- Commit history within each branch reflects incremental learning steps rather than a single coherent feature roadmap.
+- This repo will likely grow over time as new technologies or frameworks are added as new branches.

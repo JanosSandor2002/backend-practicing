@@ -1,3 +1,5 @@
+🇬🇧 English | [🇭🇺 Magyar](README_HU.md)
+
 # backend-practicing
 
 This repository is my backend development practice space — a place to experiment with different technologies and frameworks in order to deepen my understanding and compare approaches side by side.
